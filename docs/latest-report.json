@@ -1,0 +1,48 @@
+{
+  "text": "ZX81 WEATHER WALL 05 DEC 18:10Z. ALERT: COASTAL FLOOD WARNING IN ISRAEL; EXTREME HEAT WARNING IN AUSTRALIA; WINTER STORM WARNING IN RUSSIA, SERBIA; EXTREME COLD WARNING IN GREECE; HIGH WIND WARNING IN CROATIA, MONTENEGRO; SEVERE THUNDERSTORM WARNING IN ECUADOR; HURRICANE SIGNATURE BERTRAND 979MB N INDIAN; 1 MAJOR FIRE MACEIRA; HOT NIGHT 26C MANILA, 25C LAGOS, 25C LIMA, 25C ABIDJAN, 25C TARAWA; TROPICAL NIGHT 24C MUMBAI, 24C APIA, 22C SANTO DOMING; HAZARDOUS SMOKE BEIJING. HIGH 29C BRASILIA, LOW -10C URUMQI. GALE 91KMH NW PACIFIC. SNOW IN MOSCOW, ARCTIC, GREENLAND. 100 ZX81S ON WATCH.",
+  "at": "2026-12-05T18:10:28.592Z",
+  "timeStr": "05 DEC 18:10Z",
+  "graphemes": 590,
+  "limit": 300,
+  "pages": 3,
+  "posted": false,
+  "wouldPost": false,
+  "armed": true,
+  "status": "HOLD",
+  "reason": "held (off global 12h slot; UTC hour 18)",
+  "gateUnbacked": {
+    "ok": true,
+    "reason": "",
+    "detail": "pass (16 claims backed)"
+  },
+  "gateGuard": {
+    "ok": true,
+    "action": "post",
+    "reason": "",
+    "detail": "16 claim(s) backed",
+    "hadFault": false,
+    "dropped": []
+  },
+  "emptyStreak": 0,
+  "gateEmpty": {
+    "ok": true,
+    "reason": "",
+    "detail": "590 chars"
+  },
+  "gateSoak": {
+    "ok": true,
+    "reason": "",
+    "detail": "not an armed post attempt",
+    "evaluatedArmed": false
+  },
+  "image": {
+    "alt": "A 10x10 wall of 100 ZX81 screens rendering a live world weather map in 1-bit block graphics. Alerts: coastal flood warning ISRAEL; extreme heat warning AUSTRALIA; winter storm warning RUSSIA, SERBIA; extreme cold warning GREECE; high wind warning CROATIA, MONTENEGRO; severe thunderstorm warning ECUADOR; BERTRAND 979MB N INDIAN; sweltering night SE ASIA 26C, TROP ATL 25C, W AFRICA 25C, W PACIFIC 25C, PERU 25C; 1 major fire: MACEIRA; hot night N INDIA 24C, C PACIFIC 24C, N ATLANTIC 22C; hazardous smoke E ASIA. Hottest 29C at BRASILIA, coldest -10C at URUMQI. Peak gust 91 km/h at NW PACIFIC. Precipitation: rain areas and snow or wintry areas. Roughest seas at N ATLANTIC. Notable: smoky, unhealthy air over W RUSSIA, ARABIA. 8 further wildfires burning.",
+    "blobBytes": 78570,
+    "width": 2560,
+    "height": 1920
+  },
+  "cyclonesMajor": 0,
+  "newMajor": 0,
+  "frames": 10,
+  "retransmits": 0
+}
