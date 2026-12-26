@@ -1,0 +1,48 @@
+{
+  "text": "ZX81 WEATHER WALL 26 DEC 12:08Z. ALERT: COASTAL FLOOD WARNING IN BRITISH COLUMBIA; EXTREME HEAT WARNING IN AUSTRALIA; WINTER STORM WARNING IN RUSSIA, QUEBEC, MANITOBA, NUNAVUT; EXTREME COLD WARNING IN RUSSIA; HIGH WIND WARNING IN RUSSIA, GERMANY, AUSTRALIA, COSTA RICA, MONTENEGRO; HEAVY RAIN WARNING IN GREECE; SEVERE THUNDERSTORM WARNING IN ARGENTINA, GREECE, PARAGUAY; DANGEROUS COLD -28C URUMQI; HOT NIGHT 27C LAGOS, 26C MANILA, 26C ABIDJAN, 26C TARAWA, 25C LIMA, 25C APIA; TROPICAL NIGHT 22C MUMBAI, 22C SANTO DOMING; HAZARDOUS SMOKE BEIJING. GALE 62KMH GREENLAND. 100 ZX81S ON WATCH.",
+  "at": "2026-12-26T12:08:06.128Z",
+  "timeStr": "26 DEC 12:08Z",
+  "graphemes": 589,
+  "limit": 300,
+  "pages": 3,
+  "posted": true,
+  "wouldPost": true,
+  "armed": true,
+  "status": "POST",
+  "reason": "routine 6h +2 thread pages +0/6 desk replies",
+  "gateUnbacked": {
+    "ok": true,
+    "reason": "",
+    "detail": "pass (13 claims backed)"
+  },
+  "gateGuard": {
+    "ok": true,
+    "action": "post",
+    "reason": "",
+    "detail": "13 claim(s) backed",
+    "hadFault": false,
+    "dropped": []
+  },
+  "emptyStreak": 0,
+  "gateEmpty": {
+    "ok": true,
+    "reason": "",
+    "detail": "589 chars"
+  },
+  "gateSoak": {
+    "ok": true,
+    "reason": "",
+    "detail": "latest PASS 181m old",
+    "evaluatedArmed": true
+  },
+  "image": {
+    "alt": "A 10x10 wall of 100 ZX81 screens rendering a live world weather map in 1-bit block graphics. Alerts: coastal flood warning BRITISH COLUMBIA; extreme heat warning AUSTRALIA; winter storm warning RUSSIA, QUEBEC, MANITOBA, NUNAVUT; extreme cold warning RUSSIA; high wind warning RUSSIA, GERMANY, AUSTRALIA, COSTA RICA, MONTENEGRO; heavy rain warning GREECE; severe thunderstorm warning ARGENTINA, GREECE, PARAGUAY; 1 cyclone; sweltering night W AFRICA 27C, TROP ATL 26C, SE ASIA 26C, W PACIFIC 26C, C PACIFIC 25C, PERU 25C; dangerous cold MONGOLIA -28C; hot night N ATLANTIC 22C, N INDIA 22C; hazardous smoke E ASIA; drought emergency W AFRICA (GDACS). Hottest 32C at SAO PAULO, coldest -24C at URUMQI. Peak gust 62 km/h at GREENLAND. Precipitation: snow or wintry areas. Roughest seas at N ATLANTIC. Notable: smoky, unhealthy air over W RUSSIA. 7 further wildfires burning.",
+    "blobBytes": 73630,
+    "width": 2560,
+    "height": 1920
+  },
+  "cyclonesMajor": 0,
+  "newMajor": 0,
+  "frames": 10,
+  "retransmits": 0
+}
