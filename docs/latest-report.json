@@ -1,0 +1,48 @@
+{
+  "text": "ZX81 WEATHER WALL 02 JAN 12:08Z. ALERT: EVACUATION ORDER: CALIFORNIA; COASTAL FLOOD WARNING IN RUSSIA, SPAIN; FLASH FLOOD WARNING IN CALIFORNIA; EXTREME HEAT WARNING IN AUSTRALIA; WINTER STORM WARNING IN RUSSIA, FRANCE, ITALY, CZECHIA, SWITZERLAND, CROATIA, SLOVENIA; EXTREME COLD WARNING IN RUSSIA; HIGH WIND WARNING IN RUSSIA, ITALY, SPAIN, BELARUS, BULGARIA, CROATIA, BOSNIA, SLOVENIA; HEAVY RAIN WARNING IN FRANCE, ITALY, SPAIN, SAUDI ARABIA, HUNGARY, SERBIA, BULGARIA, CROATIA; SEVERE THUNDERSTORM WARNING IN NEW ZEALAND; DANGEROUS COLD -25C URUMQI; HAZARDOUS SMOKE BEIJING. 100 ZX81S ON WATCH.",
+  "at": "2027-01-02T12:08:46.534Z",
+  "timeStr": "02 JAN 12:08Z",
+  "graphemes": 599,
+  "limit": 300,
+  "pages": 3,
+  "posted": true,
+  "wouldPost": true,
+  "armed": true,
+  "status": "POST",
+  "reason": "routine 6h +2 thread pages +0/6 desk replies",
+  "gateUnbacked": {
+    "ok": true,
+    "reason": "",
+    "detail": "pass (12 claims backed)"
+  },
+  "gateGuard": {
+    "ok": true,
+    "action": "post",
+    "reason": "",
+    "detail": "12 claim(s) backed",
+    "hadFault": false,
+    "dropped": []
+  },
+  "emptyStreak": 0,
+  "gateEmpty": {
+    "ok": true,
+    "reason": "",
+    "detail": "599 chars"
+  },
+  "gateSoak": {
+    "ok": true,
+    "reason": "",
+    "detail": "latest PASS 180m old",
+    "evaluatedArmed": true
+  },
+  "image": {
+    "alt": "A 10x10 wall of 100 ZX81 screens rendering a live world weather map in 1-bit block graphics. Alerts: evacuation order CALIFORNIA; flash flood warning CALIFORNIA; coastal flood warning RUSSIA, SPAIN; extreme heat warning AUSTRALIA; winter storm warning RUSSIA, FRANCE, ITALY, CZECHIA, SWITZERLAND, CROATIA, SLOVENIA; extreme cold warning RUSSIA; high wind warning RUSSIA, ITALY, SPAIN, BELARUS, BULGARIA, CROATIA, BOSNIA, SLOVENIA; heavy rain warning FRANCE, ITALY, SPAIN, SAUDI ARABIA, HUNGARY, SERBIA, BULGARIA, CROATIA; severe thunderstorm warning NEW ZEALAND; 1 cyclone; sweltering night W AFRICA 28C, W PACIFIC 28C, TROP ATL 27C, SE ASIA 26C, C PACIFIC 25C; dangerous cold MONGOLIA -25C; hot night N INDIA 24C, N ATLANTIC 21C, CARIBBEAN 20C; hazardous smoke E ASIA; drought emergency W AFRICA (GDACS). Hottest 31C at LAGOS, coldest -21C at URUMQI. Peak gust 89 km/h at NW PACIFIC. Precipitation: rain areas and snow or wintry areas. Roughest seas at N PACIFIC. Notable: smoky, unhealthy air over N INDIA, MONGOLIA. 6 further wildfires burning.",
+    "blobBytes": 74227,
+    "width": 2560,
+    "height": 1920
+  },
+  "cyclonesMajor": 0,
+  "newMajor": 0,
+  "frames": 10,
+  "retransmits": 0
+}
